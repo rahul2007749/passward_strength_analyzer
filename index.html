@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Password Strength Analyzer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+<h1>Password Strength Analyzer</h1>
+<p class="subtitle">Simple password security checker</p>
+<div class="input-row">
+<input id="password" type="password" placeholder="Enter password">
+<button id="toggle">Show</button>
+</div>
+<button class="check-btn" onclick="checkPassword()">Check Password</button>
+<div id="result" class="result">Password Strength: —</div>
+<div class="bar"><div id="progress"></div></div>
+<p id="score">Score: 0 / 100</p>
+<div class="checks">
+<p id="length">○ At least 8 characters</p>
+<p id="upper">○ Uppercase letter</p>
+<p id="lower">○ Lowercase letter</p>
+<p id="number">○ Number</p>
+<p id="special">○ Special character</p>
+</div>
+<div class="suggestions"><h3>Suggestions</h3><p id="suggestion">Enter a password to see suggestions.</p></div>
+<button class="clear-btn" onclick="clearAll()">Clear</button>
+<p class="footer">Local browser analysis • Password is not sent anywhere</p>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
